@@ -49,6 +49,17 @@ Full setup guide with examples: [postonce.to/mcp/tiktok](https://postonce.to/mcp
 
 Not supported: text-only posts, GIFs, mixing photos and video in one post, choosing the music on a slideshow (TikTok adds music to photo posts automatically), TikTok Stories and LIVE, reading or replying to comments, DMs, and editing or deleting posts after they're published. Captions over 2,200 characters are cut off, and hashtags beyond 5 are removed.
 
+## What the server's tools can do
+
+The hosted PostOnce MCP server (`https://postonce.to/mcp`) has tools that change things on your accounts. Your agent uses them only when you ask:
+
+- **Publish and schedule:** `create_post` and `publish_post` publish a post now or at a scheduled time on the social accounts you choose.
+- **Change or cancel:** `update_post` changes a scheduled post, `cancel_post` cancels it before it goes out, and `update_draft` edits a saved draft.
+- **Automate:** `create_workflow`, `update_workflow` and `delete_workflow` set up, change and delete automatic crossposting rules.
+- **Change access:** `delete_account` disconnects a social account from PostOnce and clears its saved sign-in. Posts already published stay on the platform.
+
+The other tools only read: accounts, posts, drafts, media and analytics. The server can't send direct messages, make payments or delete posts that are already live on a platform.
+
 ## Setup (about a minute)
 
 You need a [PostOnce account](https://postonce.to?utm_source=github&utm_campaign=tiktok-mcp) (free for 7 days, no card) with your TikTok account connected.

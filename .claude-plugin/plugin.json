@@ -1,5 +1,5 @@
 {
-  "name": "tiktok-mcp",
+  "name": "postonce-tiktok",
   "version": "0.1.0",
   "description": "TikTok MCP server and skills: write, publish and schedule TikTok videos and photo slideshows through TikTok's official API, via PostOnce.",
   "author": {
@@ -17,7 +17,7 @@
     "postonce"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "displayName": "TikTok MCP",
+  "displayName": "PostOnce for TikTok",
   "privacyPolicyUrl": "https://postonce.to/privacy-policy",
   "termsOfServiceUrl": "https://postonce.to/tos",
   "supportUrl": "https://postonce.to/contact",
