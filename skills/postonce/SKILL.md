@@ -1,6 +1,6 @@
 ---
 name: postonce
-description: Publish or schedule social posts, inspect delivery, and manage automatic crossposting through a connected PostOnce MCP server. Use when the user wants to send content to their PostOnce accounts or configure a PostOnce workflow.
+description: Crosspost and autopost social posts through a connected PostOnce MCP server. Publish or schedule to every account, set up autopost workflows between accounts, and inspect delivery. Use when the user wants to send content to their PostOnce accounts or configure a PostOnce workflow.
 metadata:
   author: PostOnce
   version: "0.2.0"
