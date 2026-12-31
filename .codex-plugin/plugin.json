@@ -1,6 +1,6 @@
 {
   "name": "tiktok-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "TikTok MCP server and skills: write, publish and schedule TikTok videos and photo slideshows through TikTok's official API, via PostOnce.",
   "author": {
     "name": "PostOnce"
